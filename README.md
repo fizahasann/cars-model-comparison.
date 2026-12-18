@@ -21,7 +21,7 @@ Building on my Task 01 baseline (`cars-baseline-project`), this project compares
 ## Key Decisions
 - **Metric choice:** Used **MAE (Mean Absolute Error)** as the primary metric because it matches Task 01 and shows the average error directly in `mpg`, alongside **RMSE** and **R²**.
 - **Fair comparison:** Every model was trained and tested on the exact same `train_test_split(test_size=0.2, random_state=42)`.
-- **Winner:** `[Random Forest]` achieved the best results on the test set.
+- **Winner:** `Random Forest` achieved the best results on the test set.
 
 ## How to Run
 1. Install the required libraries:
